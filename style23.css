@@ -1,0 +1,81 @@
+/* Стилі для Етапу 23: Візуальні Ефекти та Фон (style23.css) */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #ecfdf5;
+    color: #1e293b;
+    max-width: 780px;
+    margin: 26px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #15803d;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+h1 {
+    color: #185a3a;
+    border-bottom: 2px solid #bbf7d0;
+    padding-bottom: 6px;
+}
+
+.effect-box {
+    width: 300px;
+    height: 150px;
+    margin: 34px auto;
+    cursor: pointer;
+
+    /* Завдання 1 та 2: ледь заокруглені кути та висока нижня тінь «кнопки» */
+    border-radius: 5px;
+    box-shadow: 0 10px 0 #185a3a;
+
+    /* Локальне фонове зображення (працює без зовнішніх серверів) */
+    background-image: url('bg23.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+    font-size: 20px;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.effect-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 0 #185a3a;
+}
+
+.effect-box:active {
+    transform: translateY(6px);
+    box-shadow: 0 4px 0 #185a3a;
+}
+
+.circle-preview {
+    width: 110px;
+    height: 110px;
+    margin: 14px auto;
+    border-radius: 50%;
+    background-color: #3cb371;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 13px;
+    text-align: center;
+    line-height: 110px;
+    box-shadow: 0 6px 14px rgba(24, 90, 58, 0.25);
+}
+
+.note-box {
+    background-color: #ffffff;
+    border: 1px solid #bbf7d0;
+    border-left: 5px solid #3cb371;
+    padding: 12px 16px;
+    margin-top: 18px;
+    border-radius: 6px;
+}

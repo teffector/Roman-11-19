@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>25. box-sizing</title>
+    <link rel="stylesheet" href="style25.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h1>Етап 25: box-sizing (Точність Розмірів)</h1>
+        <h2>ПРИНЦИП: Точність Макету</h2>
+        <p>Властивість <code>box-sizing</code> визначає, як браузер розраховує підсумкову ширину та висоту елемента. <strong>border-box</strong> є стандартом у сучасній веброзробці.</p>
+
+        <div class="box content-box">
+            content-box (фактична ширина: 25px + 200px + 25px = 250px)
+        </div>
+
+        <div class="box border-box">
+            border-box (рівно 200px разом із рамкою та padding)
+        </div>
+
+        <p><strong>Обов'язково:</strong> порівняйте праві краї обох прямокутників — синій блок виступає на 50 px далі праворуч!</p>
+
+        <div class="note-box">
+            <strong>Пояснення точного розрахунку:</strong> у <code>.box</code> задано <code>width: 200px</code> і <code>padding: 5px</code>, а товщина рамок становить <code>20px</code> з кожного боку.
+            <ul>
+                <li><strong>.content-box (синя рамка):</strong> <code>padding</code> і <code>border</code> додаються зовні, тому з кожного боку додається <code>5px + 20px = 25px</code>. Разом: <code>25px + 200px + 25px = 250px</code> по ширині (і <code>150px</code> по висоті).</li>
+                <li><strong>.border-box (зелена рамка):</strong> обидва відступи та рамка вбудовуються всередину заданого розміру, тож зовнішня ширина залишається рівно <code>200px</code> (вміст усередині стискається до <code>150px</code>).</li>
+            </ul>
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

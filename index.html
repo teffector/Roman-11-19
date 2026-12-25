@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 04 — Зовнішні CSS-файли | Слабко Роман (11-Г)</title>
+    <meta name="description" content="Завдання 11_7_4 (HTML 04): зовнішні файли стилів CSS для етапів 18–25 та пояснення до кожного експерименту. Виконав Слабко Роман, 11-Г.">
+    <link rel="stylesheet" href="style_index.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="page-header">
+            <img src="favicon.svg" alt="Логотип R">
+            <div>
+                <h1>11_7_4 — Зовнішні CSS-файли (HTML 04)</h1>
+                <p class="subtitle">Виконав: <strong>Слабко Роман</strong>, 11-Г клас &bull; Етапи 18–25 із розділенням структури (HTML) та оформлення (CSS)</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>Навігація по сторінках (етапи 18–25)</h2>
+            <div class="links-container">
+                <a href="index18.html">18. Box Model</a>
+                <a href="index19.html">19. Типографіка</a>
+                <a href="index20.html">20. Position</a>
+                <a href="index21.html">21. Flexbox</a>
+                <a href="index22.html">22. CSS Grid</a>
+                <a href="index23.html">23. Ефекти та фон</a>
+                <a href="index24.html">24. Трансформації</a>
+                <a href="index25.html">25. Box Sizing</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Пояснення до виконаних завдань та експериментів</h2>
+
+            <div class="explanation-box box-18">
+                <h3>Етап 18: Модель коробки (Box Model)</h3>
+                <p>Встановлено <code>padding: 40px 10px</code>: верхній і нижній внутрішні відступи зросли до 40 px, а лівий і правий зменшилися до 10 px, тому блок став помітно вищим усередині, а текст ближче до бічних меж.</p>
+                <p>Рамка <code>border: 10px dashed red</code> замінила тонку суцільну синю лінію на товсту пунктирну червону, що одразу робить межі елемента виразними. Додатково <code>margin</code> змінено до <code>5px auto</code> (5 px зверху і знизу замість 40 px).</p>
+                <span class="stage-tag">Файли: index18.html + style18.css &bull; <a href="index18.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-19">
+                <h3>Етап 19: Типографіка та шрифти</h3>
+                <p>Збільшення <code>font-size</code> з 18 px до <code>24px</code> робить абзац значно помітнішим, посилюючи візуальний акцент на сторінці.</p>
+                <p>Властивість <code>text-transform: lowercase</code> переводить увесь текст у нижній регістр. Попри великий розмір, довгі блоки тексту в нижньому регістрі читати легше, ніж у <code>uppercase</code>, бо літери мають різну висоту (виносні елементи), і око швидше впізнає форму кожного слова. Також додано окремий приклад із <code>line-height: 1.0</code> для порівняння читабельності.</p>
+                <span class="stage-tag">Файли: index19.html + style19.css &bull; <a href="index19.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-20">
+                <h3>Етап 20: Позиціонування (Position)</h3>
+                <p>Властивість <code>position: sticky</code> працює всередині звичайного потоку документа й «прилипає» лише після досягнення порогу (наприклад, <code>top: 0</code>). Коли її змінили на <code>position: fixed</code>, видалили <code>top: 0</code> і додали <code>bottom: 0; left: 0;</code>, блок повністю вилучився з потоку й прикріпився до нижнього краю вікна браузера (viewport) як постійний нижній колонтитул.</p>
+                <span class="stage-tag">Файли: index20.html + style20.css &bull; <a href="index20.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-21">
+                <h3>Етап 21: Flexbox (гнучкий макет)</h3>
+                <p>Властивість <code>flex-direction: column</code> повернула головну вісь контейнера на 90° — із горизонтальної на вертикальну. Тому ролі властивостей помінялися місцями: тепер <code>justify-content: center</code> вирівнює елементи по <strong>вертикалі</strong> (вздовж головної осі), а <code>align-items: center</code> — по <strong>горизонталі</strong> (вздовж поперечної осі).</p>
+                <span class="stage-tag">Файли: index21.html + style21.css &bull; <a href="index21.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-22">
+                <h3>Етап 22: Grid (сітковий макет)</h3>
+                <p>Задано <code>grid-template-columns: 100px 3fr</code> і <code>gap: 25px</code>. Принципова різниця між одиницями: <code>100px</code> — це фіксована ширина, яка не змінюється при звуженні чи розширенні вікна, а <code>3fr</code> — гнучка частка всього вільного простору, який лишився після фіксованої колонки та проміжку <code>gap</code>, тому друга колонка автоматично підлаштовується під екран.</p>
+                <span class="stage-tag">Файли: index22.html + style22.css &bull; <a href="index22.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-23">
+                <h3>Етап 23: Візуальні ефекти та фон</h3>
+                <p>У <code>.effect-box</code> задано <code>border-radius: 5px</code> і <code>box-shadow: 0 10px 0 #185a3a</code>, а зовнішній фон замінено на локальне зображення <code>bg23.png</code>. Нульове зміщення по <strong>X</strong> (<code>0</code>) залишає тінь рівно під блоком без зсуву вбік, нульове розмиття (<code>0</code>) робить її край чітким і твердим, а зміщення <code>10px</code> по <strong>Y</strong> формує нижню грань — це створює ілюзію об’ємної кнопки, що виступає над поверхнею. Додано ефект натискання при <code>:hover</code> і <code>:active</code>.</p>
+                <span class="stage-tag">Файли: index23.html + style23.css + bg23.png &bull; <a href="index23.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-24">
+                <h3>Етап 24: Трансформації та переходи</h3>
+                <p>Функція <code>scaleX(0.5)</code> стискає елемент удвічі лише по горизонталі (ширина стає 50%, а висота не змінюється), а <code>rotate(180deg)</code> розвертає його на 180°. Властивість <code>transition: all 4s linear</code> розтягує зміну на 4 секунди з абсолютно однаковою швидкістю від початку до кінця — без плавного розгону чи гальмування.</p>
+                <span class="stage-tag">Файли: index24.html + style24.css &bull; <a href="index24.html">Відкрити &rarr;</a></span>
+            </div>
+
+            <div class="explanation-box box-25">
+                <h3>Етап 25: Розміри та box-sizing</h3>
+                <p>Для обох коробок задано <code>width: 200px</code>, <code>padding: 5px</code> і рамку завтовшки <code>20px</code> (синя для <code>.content-box</code>, зелена для <code>.border-box</code>). Через <code>content-box</code> відступи та рамки додаються <em>зовні</em> до ширини вмісту: фактична ширина складає <code>25px + 200px + 25px = 250px</code> (по 25 px = 5 px padding + 20 px border з кожного боку). Натомість <code>border-box</code> вкладає і padding, і рамку всередину заданої ширини, тому коробка завжди залишається рівно <code>200px</code>.</p>
+                <span class="stage-tag">Файли: index25.html + style25.css &bull; <a href="index25.html">Відкрити &rarr;</a></span>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            Слабко Роман &bull; 11-Г клас &bull; Інформатика (І семестр, 2026) &bull; Зовнішні CSS-файли та GitHub Pages
+        </footer>
+    </div>
+</body>
+</html>

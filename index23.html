@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>23. Візуальні Ефекти та Фон</title>
+    <link rel="stylesheet" href="style23.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h1>Етап 23: Візуальні Ефекти (Тіні, Кути, Фон)</h1>
+        <h2>ПРИНЦИП: Естетика та Глибина</h2>
+
+        <div class="effect-box">
+            Висока Кнопка (натисни!)
+        </div>
+
+        <p>Цей елемент має <code>border-radius: 5px</code> та тверду нижню тінь <code>box-shadow: 0 10px 0 #185a3a</code>. Локальне зображення <code>bg23.png</code> повністю покриває блок завдяки <code>background-size: cover</code>. Наведіть курсор або натисніть на блок, щоб побачити ефект натискання кнопки.</p>
+
+        <h3>Додатковий експеримент: <code>border-radius: 50%</code></h3>
+        <div class="circle-preview">Коло (50%)</div>
+
+        <div class="note-box">
+            <strong>Пояснення:</strong> у записі <code>box-shadow: 0 10px 0 #185a3a</code> перше значення (<code>X = 0</code>) прибирає зміщення вбік, третє значення (<code>blur = 0</code>) прибирає розмиття, а вертикальний зсув (<code>Y = 10px</code>) опускає суцільну темну грань рівно вниз на 10 px — саме це створює ефект об’ємної кнопки, яка виступає над сторінкою. (Якби обидва зміщення X і Y дорівнювали нулю, тінь лягла б рівномірно навколо всього периметра як підсвічування, а не об’ємна нижня грань.)
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

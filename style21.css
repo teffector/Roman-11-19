@@ -1,0 +1,63 @@
+/* Стилі для Етапу 21: Flexbox (style21.css) */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fff5f5;
+    color: #1f2937;
+    max-width: 780px;
+    margin: 26px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #dc2626;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+h1 {
+    color: #e04a32;
+    border-bottom: 2px solid #fecaca;
+    padding-bottom: 6px;
+}
+
+.flex-container {
+    /* Увімкнення Flexbox */
+    display: flex;
+    /* Завдання 1: розташування в стовпець */
+    flex-direction: column;
+    /* Завдання 2: центрування вздовж головної (тепер вертикальної) осі */
+    justify-content: center;
+    /* Завдання 3: центрування вздовж поперечної (тепер горизонтальної) осі */
+    align-items: center;
+    gap: 12px;
+    min-height: 260px;
+
+    background-color: #ffe0e0;
+    padding: 20px;
+    border: 2px solid #ff6347;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.flex-item {
+    background-color: #ff6347;
+    color: white;
+    width: 140px;
+    padding: 14px 0;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.note-box {
+    background-color: #ffffff;
+    border: 1px solid #fecaca;
+    border-left: 5px solid #ff6347;
+    padding: 12px 16px;
+    margin-top: 18px;
+    border-radius: 6px;
+}

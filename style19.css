@@ -1,0 +1,62 @@
+/* Стилі для Етапу 19: Типографіка (style19.css) */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf5ff;
+    color: #1f2937;
+    max-width: 800px;
+    margin: 26px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #9400d3;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header-19 {
+    color: #9400d3;
+    font-family: Georgia, serif; /* Шрифт із зарубками */
+    text-transform: uppercase; /* Заголовок великими літерами */
+    border-bottom: 2px solid #e9d5ff;
+    padding-bottom: 6px;
+}
+
+.text-demo {
+    font-family: Arial, sans-serif; /* Шрифт без зарубок */
+    font-size: 24px; /* Завдання 1: збільшено до 24px */
+    font-weight: 700; /* Жирний шрифт */
+    line-height: 1.6; /* Оптимальний міжрядковий інтервал */
+    text-transform: lowercase; /* Завдання 2: усі літери малі */
+    color: #2e1065;
+    text-align: justify;
+    background-color: #ffffff;
+    border: 1px solid #d8b4fe;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* Додатковий експеримент для порівняння з line-height: 1.0 */
+.text-demo-tight {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.0;
+    color: #581c87;
+    background-color: #f3e8ff;
+    border-left: 4px solid #9400d3;
+    padding: 12px 14px;
+}
+
+.note-box {
+    background-color: #ffffff;
+    border: 1px solid #ddd6fe;
+    border-left: 5px solid #9400d3;
+    padding: 12px 16px;
+    margin-top: 16px;
+    border-radius: 6px;
+    line-height: 1.5;
+}

@@ -1,0 +1,160 @@
+/* Основні стилі головної сторінки (style_index.css) — Слабко Роман, 11-Г */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 32px 24px;
+    line-height: 1.6;
+}
+
+.page-wrapper {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 6px solid #1d4ed8;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 26px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.page-header img {
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+h1, h2, h3 {
+    color: #1d4ed8;
+    border-bottom: 2px solid #bfdbfe;
+    padding-bottom: 6px;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 1.65rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    margin: 0;
+    color: #475569;
+    font-size: 0.96rem;
+}
+
+/* Меню посилань на Flexbox */
+.links-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: flex-start;
+    margin: 18px 0 30px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.links-container a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.links-container a:hover {
+    background-color: #1e3a8a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(30, 58, 138, 0.25);
+}
+
+/* Окремі блоки пояснень для кожного етапу */
+.explanation-box {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 6px solid #2563eb;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+}
+
+.explanation-box h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.explanation-box p {
+    margin: 8px 0;
+}
+
+.explanation-box code {
+    background-color: #e2e8f0;
+    color: #0f172a;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    font-size: 0.9em;
+}
+
+.stage-tag {
+    display: inline-block;
+    background-color: #eff6ff;
+    color: #1e40af;
+    border: 1px solid #bfdbfe;
+    font-family: Consolas, monospace;
+    font-size: 0.82rem;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-top: 6px;
+}
+
+.stage-tag a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.stage-tag a:hover {
+    text-decoration: underline;
+}
+
+/* Акцентні кольори лівої смуги відповідно до теми кожного етапу */
+.box-18 { border-left-color: #1e90ff; }
+.box-19 { border-left-color: #9400d3; }
+.box-20 { border-left-color: #ff8c00; }
+.box-21 { border-left-color: #ff6347; }
+.box-22 { border-left-color: #009acd; }
+.box-23 { border-left-color: #3cb371; }
+.box-24 { border-left-color: #f59e0b; }
+.box-25 { border-left-color: #dc143c; }
+
+.page-footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 2px solid #cbd5e1;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+}

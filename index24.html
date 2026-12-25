@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24. Переходи та Трансформації</title>
+    <link rel="stylesheet" href="style24.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h1>Етап 24: Трансформації та Переходи</h1>
+        <h2>ПРИНЦИП: Інтерактивність та Плавність</h2>
+        <p>Наведіть курсор на помаранчевий квадрат і потримайте 4 секунди — він плавно стиснеться по горизонталі, розвернеться на 180&deg; і змінить колір на червоно-помаранчевий.</p>
+
+        <div class="hover-box">
+            Наведи мене!
+        </div>
+
+        <p><strong>Обов'язково:</strong> якщо прибрати властивість <code>transition</code> у <code>style24.css</code>, усі ці перетворення відбуватимуться миттєво без жодної анімації.</p>
+
+        <div class="note-box">
+            <strong>Пояснення:</strong> функція <code>scaleX(0.5)</code> стискає ширину блока до 50% від початкової (висота залишається незмінною), а <code>rotate(180deg)</code> перевертає його догори дриґом. Режим <code>transition: all 4s linear</code> задає постійну рівномірну швидкість анімації протягом усіх 4 секунд — без прискорення на старті та сповільнення наприкінці.
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

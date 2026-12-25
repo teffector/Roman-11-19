@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20. Position: Fixed (Нижній колонтитул)</title>
+    <link rel="stylesheet" href="style20.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div class="sticky-header">
+        <h1>Етап 20: position: fixed — фіксований нижній колонтитул (bottom: 0; left: 0;)</h1>
+    </div>
+
+    <div class="content-filler">
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h2>ПРИНЦИП: Потік документа та зміна sticky &rarr; fixed</h2>
+        <p>Раніше цей помаранчевий блок мав <code>position: sticky</code> і <code>top: 0</code>, тому залишався у звичайному потоці, поки не торкався верхньої межі вікна. Тепер у <code>style20.css</code> застосовано <code>position: fixed</code>, прибрано <code>top: 0</code> та додано <code>bottom: 0; left: 0;</code>.</p>
+
+        <div class="note-box">
+            <strong>Пояснення:</strong> <code>position: fixed</code> повністю вилучає елемент зі звичайного потоку документа й прив’язує його напряму до вікна браузера (viewport). Тому він перестав «прилипати» при прокручуванні як <code>sticky</code>, а назавжди зафіксувався вздовж нижнього краю екрана незалежно від того, куди користувач прокручує сторінку.
+        </div>
+
+        <p><strong>Прокрутіть сторінку вниз, щоб перевірити фіксацію панелі.</strong></p>
+        <p>Абзац 1 — текст для демонстрації прокручування сторінки.</p>
+        <p>Абзац 2 — помаранчевий колонтитул увесь час залишається знизу.</p>
+        <p>Абзац 3 — це зручно для постійних панелей дій, банерів або мобільної навігації.</p>
+        <p>Абзац 4 — продовжуйте гортати донизу.</p>
+        <p>Абзац 5 — кінець прикладу розташований нижче завдяки великій висоті контейнера.</p>
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

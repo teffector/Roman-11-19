@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22. CSS Grid</title>
+    <link rel="stylesheet" href="style22.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h1>Етап 22: Grid (Сітковий Макет)</h1>
+        <h2>ПРИНЦИП: Двовимірний Макет</h2>
+        <p>CSS Grid дозволяє одночасно керувати рядками та стовпцями. Тут налаштовано сітку 2&times;2 із мішаними одиницями вимірювання: <code>grid-template-columns: 100px 3fr</code> та <code>gap: 25px</code> (порівняйте з початковим <code>1fr 1fr</code> або експериментом <code>1fr 2fr</code>).</p>
+
+        <div class="grid-container">
+            <div class="grid-item">100px (1)</div>
+            <div class="grid-item">3fr — гнучка колонка (2)</div>
+            <div class="grid-item">100px (3)</div>
+            <div class="grid-item">3fr — гнучка колонка (4)</div>
+        </div>
+
+        <div class="note-box">
+            <strong>Пояснення:</strong> колонка <code>100px</code> завжди має суворо фіксовану ширину в пікселях, незалежно від розміру екрана. Натомість <code>3fr</code> (три частки вільного простору) займає весь простір, що залишився після віднімання фіксованої колонки та проміжку <code>gap: 25px</code>, і автоматично розтягується чи стискається під час зміни ширини вікна.
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

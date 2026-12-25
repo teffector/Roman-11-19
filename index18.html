@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>18. Модель Коробки CSS</title>
+    <link rel="stylesheet" href="style18.css">
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; На головну (index.html)</a>
+        <h1 class="header-18">Етап 18: Модель Коробки (Box Model)</h1>
+        <h2>ПРИНЦИП: Розміри та Простір</h2>
+
+        <div class="box-model-demo">
+            Я — Вміст (Content). Мій простір до рамки — <strong>Padding</strong> (40px зверху/знизу, 10px з боків). Простір до сусідніх елементів — <strong>Margin</strong> (5px).
+        </div>
+
+        <p>Зовнішній простір навколо червоної пунктирної рамки — це <strong>Margin</strong>. Простір між текстом і рамкою — це <strong>Padding</strong>.</p>
+        <p><strong>Виконаний експеримент:</strong> змінено <code>padding: 40px 10px</code>, <code>border: 10px dashed red</code> та <code>margin: 5px auto</code> у файлі <code>style18.css</code>.</p>
+
+        <div class="note-box">
+            <strong>Пояснення:</strong> збільшення верхнього і нижнього <code>padding</code> до <code>40px</code> додало багато «повітря» над і під текстом, тоді як бічні відступи <code>10px</code> тримають текст ближче до країв. Рамка <code>10px dashed red</code> зробила коробку масивнішою та візуально чітко відокремила її від решти сторінки, а <code>margin: 5px auto</code> зменшив вертикальний відступ до сусідніх елементів.
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>
